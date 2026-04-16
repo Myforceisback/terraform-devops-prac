@@ -1,0 +1,41 @@
+# Локальные файлы Terraform
+**/.terraform/
+
+# Файлы состояния Terraform
+*.tfstate
+*.tfstate.*
+
+# Файлы крешей Terraform
+crash.log
+crash.*.log
+
+# Файлы переменных Terraform
+*.tfvars
+*.tfvars.json
+
+# Файлы блокировки Terraform
+.terraform.lock.hcl
+
+# Файлы плана Terraform
+*.tfplan
+
+# Файлы переопределений Terraform
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Файлы конфигурации CLI Terraform
+.terraformrc
+terraform.rc
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS файлы
+.DS_Store
+Thumbs.db
